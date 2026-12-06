@@ -1,0 +1,8 @@
+mlx-whisper
+numpy
+scipy
+pypng
+fastapi
+uvicorn[standard]
+playwright
+websockets

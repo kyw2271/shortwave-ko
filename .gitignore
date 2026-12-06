@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 수신 녹음/스캔 임시 파일
+rec/*
+!rec/.gitkeep
+
+# macOS
+.DS_Store
+
+# 로컬 설정/로그
+*.log
+.env
