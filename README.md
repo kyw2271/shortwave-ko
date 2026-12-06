@@ -1,5 +1,7 @@
 # 단파 라디오 실시간 한국어 자막 (Shortwave → Korean)
 
+**English version:** [README.en.md](README.en.md)
+
 `receiverbook.de` 에 모여 있는 공개 SDR 수신기(**KiwiSDR · WebSDR**)로 단파 방송을 받아,
 **원음과 함께 한국어 자막을 실시간으로** 보여주는 웹 대시보드입니다.
 
